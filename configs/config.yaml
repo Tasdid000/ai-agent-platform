@@ -1,0 +1,12 @@
+
+provider: router
+providers:
+  openai: ""
+  anthropic: ""
+  gemini: ""
+  zhipu: ""
+  openrouter: ""
+  deepseek: ""
+  qwen: ""
+  groq: ""
+  cerebras: ""
